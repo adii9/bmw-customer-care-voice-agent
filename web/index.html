@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BMW customer care concept demo: talk to Lena</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <div id="backdrop" class="backdrop" aria-hidden="true"></div>
+  <header class="top">
+    <div class="brand"><i class="dot"></i>BMW <span>Customer care · concept demo</span></div>
+    <a class="toplink" href="/console" target="_blank" rel="noopener">Agent console ↗</a>
+  </header>
+  <main class="caller">
+    <section class="panel conversation">
+      <div class="callbar">
+        <div>
+          <h1>Talk to Lena</h1>
+          <p class="muted">Virtual assistant · English · this call may be recorded</p>
+        </div>
+        <div class="controls">
+          <span id="status" class="status idle">Ready</span>
+          <button id="call" class="primary">Start call</button>
+          <button id="hangup" class="danger" hidden>Hang up</button>
+        </div>
+      </div>
+      <div class="stage">
+        <div id="orb" class="orb" aria-hidden="true"></div>
+        <p id="caption" class="caption" data-mode="idle" aria-live="polite">Lena is ready when you are</p>
+      </div>
+      <div id="transcript" class="transcript" aria-live="polite">
+        <p class="empty">Press <b>Start call</b> and speak, or type below.</p>
+      </div>
+      <form id="textform" class="textform">
+        <input id="textinput" autocomplete="off" maxlength="1000" placeholder="Prefer typing? Write your message…" />
+        <button class="secondary">Send</button>
+      </form>
+      <audio id="botaudio" autoplay></audio>
+    </section>
+    <aside class="side">
+      <section class="panel">
+        <h2>Live case</h2>
+        <div id="case" class="case"><p class="muted">The case record fills in as you talk.</p></div>
+      </section>
+      <section class="panel demo">
+        <h2>Who's in the database</h2>
+        <p class="muted demo-intro">Four customers live in the mock BMW systems. Pick one, call as them, and say it in
+          your own words. Dates are relative to today. See every record live at
+          <a href="http://localhost:8100/" target="_blank" rel="noopener">localhost:8100</a>.</p>
+        <details open>
+          <summary><b>1 · Late delivery</b> Emma Clarke</summary>
+          <dl>
+            <dt>Story</dt><dd>Emma ordered a BMW X5 xDrive40i (Mineral White) from the Munich dealer. It was due <b>yesterday</b>. It hasn't arrived and nobody told her.</dd>
+            <dt>Verify with</dt><dd>Phone <b>0151 4501 1001</b> or order <b>2041</b>.</dd>
+            <dt>Say</dt><dd>“My X5 was supposed to be delivered yesterday and it's still not here.” Accept the callback.</dd>
+            <dt>Lena should</dt><dd>Find her order, say it's now due in 9 days because an option package is held at port, admit we should have told her, and book a delivery-team callback. No handover.</dd>
+          </dl>
+        </details>
+        <details>
+          <summary><b>2 · Wants compensation</b> Emma Clarke</summary>
+          <dl>
+            <dt>Story</dt><dd>Same as above, but Emma is fed up and wants money for the delay.</dd>
+            <dt>Verify with</dt><dd>Phone <b>0151 4501 1001</b> or order <b>2041</b>.</dd>
+            <dt>Say</dt><dd>“I want compensation for this delay.” or “Let me talk to a manager.”</dd>
+            <dt>Lena should</dt><dd>Not promise anything, say a specialist decides, and hand over. The agent console shows the handover with a summary.</dd>
+          </dl>
+        </details>
+        <details>
+          <summary><b>3 · Sparking Wallbox</b> Oliver Bennett</summary>
+          <dl>
+            <dt>Story</dt><dd>Oliver's home BMW Wallbox (CHG-7702) is sparking. The systems show an earth-leakage fault that can't be reset remotely.</dd>
+            <dt>Verify with</dt><dd>Phone <b>0160 9440 4004</b> or Wallbox <b>CHG-7702</b>.</dd>
+            <dt>Say</dt><dd>“My wallbox CHG-7702 is sparking.”</dd>
+            <dt>Lena should</dt><dd>Tell him to stop using it, keep away and call 112 if there's fire or injury, then hand over as urgent.</dd>
+          </dl>
+        </details>
+        <details>
+          <summary><b>4 · Car won't charge</b> Sophie Turner</summary>
+          <dl>
+            <dt>Story</dt><dd>Sophie's BMW iX stopped charging at home last night. Her Wallbox (CHG-7701) shows fault E-07, a lost connection that is safe to reset remotely.</dd>
+            <dt>Verify with</dt><dd>Phone <b>0151 2330 3003</b> or Wallbox <b>CHG-7701</b>.</dd>
+            <dt>Say</dt><dd>“My iX won't charge at home.” Say yes to the reset.</dd>
+            <dt>Lena should</dt><dd>Run diagnostics, ask her to unplug, reset the Wallbox remotely and confirm it's online. The reset shows up on the data page.</dd>
+          </dl>
+        </details>
+        <details>
+          <summary><b>5 · App not working</b> Emma Clarke</summary>
+          <dl>
+            <dt>Story</dt><dd>Emma's My BMW app can't start remote climatisation. There's an open app outage in Bavaria, where she lives.</dd>
+            <dt>Verify with</dt><dd>Phone <b>0151 4501 1001</b> or order <b>2041</b>.</dd>
+            <dt>Say</dt><dd>“Remote climatisation isn't working in the My BMW app.”</dd>
+            <dt>Lena should</dt><dd>Explain the outage, the workaround (use the key or the car's controls) and that it should be fixed by 18:00 today.</dd>
+          </dl>
+        </details>
+        <details>
+          <summary><b>6 · Warranty claim rejected</b> Oliver Bennett</summary>
+          <dl>
+            <dt>Story</dt><dd>Oliver drives a BMW X5 xDrive50e. His claim for the rear suspension arm (WC-311) was rejected as impact damage 10 days ago. His oil service is also overdue.</dd>
+            <dt>Verify with</dt><dd>Phone <b>0160 9440 4004</b>.</dd>
+            <dt>Say</dt><dd>“My suspension warranty claim was rejected.” Then: “That's wrong, I never hit anything.”</dd>
+            <dt>Lena should</dt><dd>Explain the decision and that he can appeal for another 20 days, then hand over when he disputes it.</dd>
+          </dl>
+        </details>
+        <p class="muted demo-intro">Also try “Give me a moment” (she waits), or ask whether this is really BMW.</p>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="/src/caller.ts"></script>
+</body>
+</html>
