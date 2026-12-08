@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2060" height="1200" viewBox="0 0 2060 1200" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d13212"/></marker></defs>
+<rect width="2060" height="1200" fill="#ffffff"/>
+<text x="40" y="42" font-size="24" font-weight="700" fill="#16191f">BMW Customer Care voice agent · production architecture (intranet only)</text>
+<text x="40" y="66" font-size="13" fill="#545b64">1 customer calls · 2 contact centre transfers the call over SIP · 3 speech to text · 4 guard + agent turn on the BMW LLM API · 5 tools · 6 speech out · 7 handover saved · 8 call goes back to a specialist with the summary</text>
+<rect x="285" y="200" width="260" height="192" rx="10" fill="none" stroke="#545b64" stroke-width="1.6" stroke-dasharray='6 4'/>
+<text x="297" y="220" font-size="13" font-weight="700" fill="#545b64">Contact centre</text>
+<rect x="560" y="200" width="1140" height="970" rx="10" fill="none" stroke="#232f3e" stroke-width="1.6" stroke-dasharray='8 4'/>
+<text x="572" y="220" font-size="13" font-weight="700" fill="#232f3e">AWS account in BMW&#x27;s cloud landing zone · eu-central-1 (Frankfurt)</text>
+<rect x="820" y="232" width="840" height="104" rx="10" fill="none" stroke="#545b64" stroke-width="1.6" stroke-dasharray='6 4'/>
+<text x="832" y="252" font-size="13" font-weight="700" fill="#545b64">AWS AI services · reached only through VPC endpoints</text>
+<rect x="580" y="360" width="1100" height="510" rx="10" fill="none" stroke="#1d8102" stroke-width="1.6" stroke-dasharray='6 4'/>
+<text x="592" y="380" font-size="13" font-weight="700" fill="#1d8102">VPC · private subnets in 2 AZs · no internet gateway, no NAT · joined to the BMW network via Transit Gateway</text>
+<rect x="820" y="400" width="840" height="440" rx="10" fill="#fffaf2" stroke="#e07b00" stroke-width="1.6" />
+<text x="832" y="420" font-size="13" font-weight="700" fill="#e07b00">ECS Fargate · voice agent service (×N copies, autoscaled)</text>
+<rect x="1730" y="200" width="300" height="970" rx="10" fill="#f7faff" stroke="#1c69d4" stroke-width="1.6" stroke-dasharray='8 4'/>
+<text x="1742" y="220" font-size="13" font-weight="700" fill="#1c69d4">BMW corporate network (intranet)</text>
+<polyline points="260,280 300,280" fill="none" stroke="#d13212" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arrm)"/>
+<polyline points="415,382 415,420" fill="none" stroke="#4a5568" stroke-width="1.5"  marker-start="url(#arr)" marker-end="url(#arr)"/>
+<polyline points="530,468 600,468 600,467" fill="none" stroke="#4a5568" stroke-width="1.5"  marker-start="url(#arr)" marker-end="url(#arr)"/>
+<polyline points="800,490 840,490" fill="none" stroke="#d13212" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arrm)"/>
+<polyline points="990,490 1005,490" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1080,450 1080,324" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arr)"/>
+<polyline points="1155,490 1170,490" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1320,490 1335,490" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1440,450 1440,350 1880,350 1880,332" fill="none" stroke="#4a5568" stroke-width="1.5"  marker-start="url(#arr)" marker-end="url(#arr)"/>
+<polyline points="1485,490 1500,490" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1575,450 1575,324" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arr)"/>
+<polyline points="1575,530 1575,556 915,556 915,530" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1450,530 1450,578 1575,578 1575,600" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1650,640 1690,640 1690,409 1750,409" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1245,600 1245,530" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1380,530 1380,600" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1575,680 1575,775 1320,775" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1245,680 1245,740" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1245,810 1245,910" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1410,680 1410,910" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1410,982 1410,1040" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1485,1076 1720,1076 1720,471 1750,471" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1245,982 1245,1040" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="300,375 272,375 272,1130 1245,1130 1245,1112" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="300,350 150,350 150,600" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="300,645 260,645" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="530,640 600,640" fill="none" stroke="#4a5568" stroke-width="1.5"  marker-start="url(#arr)" marker-end="url(#arr)"/>
+<polyline points="800,640 840,640" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="820,780 800,780" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arr)"/>
+<polyline points="915,910 915,840" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arr)"/>
+<polyline points="1080,840 1080,910" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arr)"/>
+<polyline points="1575,910 1575,840" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 4"  marker-end="url(#arr)"/>
+<polyline points="1080,982 1080,1040" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1080,1112 1080,1150 1880,1150 1880,1112" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<polyline points="1750,946 1650,946" fill="none" stroke="#4a5568" stroke-width="1.5"   marker-end="url(#arr)"/>
+<rect x="251" y="258" width="58" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="280" y="270" font-size="11" text-anchor="middle" fill="#d13212">1 · call</text>
+<rect x="324" y="390" width="182" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="415" y="402" font-size="11" text-anchor="middle" fill="#4a5568">2 · SIP + case id · 8 · back</text>
+<rect x="539" y="442" width="51" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="565" y="454" font-size="11" text-anchor="middle" fill="#4a5568">2 · SIP</text>
+<rect x="1048" y="332" width="64" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1080" y="344" font-size="11" text-anchor="middle" fill="#4a5568">3 · audio</text>
+<rect x="1155" y="480" width="14" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1162" y="492" font-size="11" text-anchor="middle" fill="#4a5568">3</text>
+<rect x="1320" y="480" width="14" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1328" y="492" font-size="11" text-anchor="middle" fill="#4a5568">4</text>
+<rect x="1640" y="335" width="120" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1700" y="347" font-size="11" text-anchor="middle" fill="#4a5568">4 · prompt / reply</text>
+<rect x="1485" y="480" width="14" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1492" y="492" font-size="11" text-anchor="middle" fill="#4a5568">6</text>
+<rect x="1552" y="378" width="45" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1575" y="390" font-size="11" text-anchor="middle" fill="#4a5568">speech</text>
+<rect x="1033" y="546" width="95" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1080" y="558" font-size="11" text-anchor="middle" fill="#4a5568">6 · speech out</text>
+<rect x="1513" y="568" width="14" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1520" y="580" font-size="11" text-anchor="middle" fill="#4a5568">5</text>
+<rect x="1683" y="590" width="58" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1712" y="602" font-size="11" text-anchor="middle" fill="#4a5568">5 · REST</text>
+<rect x="1387" y="582" width="14" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1394" y="594" font-size="11" text-anchor="middle" fill="#4a5568">7</text>
+<rect x="1188" y="878" width="113" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1245" y="890" font-size="11" text-anchor="middle" fill="#4a5568">cases + handovers</text>
+<rect x="1629" y="1066" width="82" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1670" y="1078" font-size="11" text-anchor="middle" fill="#4a5568">into the CRM</text>
+<rect x="200" y="990" width="144" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="272" y="1002" font-size="11" text-anchor="middle" fill="#4a5568">8 · flow reads summary</text>
+<rect x="90" y="440" width="120" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="150" y="452" font-size="11" text-anchor="middle" fill="#4a5568">8 · call + summary</text>
+<rect x="871" y="878" width="89" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="915" y="890" font-size="11" text-anchor="middle" fill="#4a5568">keys at start</text>
+<rect x="1033" y="878" width="95" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1080" y="890" font-size="11" text-anchor="middle" fill="#4a5568">logs + metrics</text>
+<rect x="1556" y="878" width="39" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1575" y="890" font-size="11" text-anchor="middle" fill="#4a5568">image</text>
+<rect x="1277" y="1140" width="45" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1300" y="1152" font-size="11" text-anchor="middle" fill="#4a5568">alerts</text>
+<rect x="1665" y="920" width="70" height="16" rx="3" fill="#ffffff" opacity="0.92"/>
+<text x="1700" y="932" font-size="11" text-anchor="middle" fill="#4a5568">image push</text>
+<rect x="40" y="100" width="300" height="56" rx="8" fill="#f3ecfd" stroke="#7d3fd1" stroke-width="1.4"/>
+<text x="190.0" y="119" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Contact centre and people</text>
+<text x="190.0" y="135" font-size="11" text-anchor="middle" fill="#414d5c">phone platform, specialists, console</text>
+<rect x="370" y="100" width="300" height="56" rx="8" fill="#fdecea" stroke="#d13212" stroke-width="1.4"/>
+<text x="520.0" y="119" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Entry points</text>
+<text x="520.0" y="135" font-size="11" text-anchor="middle" fill="#414d5c">SIP and HTTPS, from the BMW network only</text>
+<rect x="700" y="100" width="300" height="56" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="850.0" y="119" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Our voice agent</text>
+<text x="850.0" y="135" font-size="11" text-anchor="middle" fill="#414d5c">one container image, runs as N copies</text>
+<rect x="1030" y="100" width="300" height="56" rx="8" fill="#eefaf0" stroke="#1d8102" stroke-width="1.4"/>
+<text x="1180.0" y="119" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">AWS AI services</text>
+<text x="1180.0" y="135" font-size="11" text-anchor="middle" fill="#414d5c">speech in and out</text>
+<rect x="1360" y="100" width="300" height="56" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="1510.0" y="119" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">AWS-managed data and operations</text>
+<text x="1510.0" y="135" font-size="11" text-anchor="middle" fill="#414d5c">storage, queues, logs, alarms</text>
+<rect x="1690" y="100" width="330" height="56" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1855.0" y="119" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">BMW intranet systems</text>
+<text x="1855.0" y="135" font-size="11" text-anchor="middle" fill="#414d5c">LLM API, enterprise APIs, CI/CD, on-call</text>
+<rect x="40" y="240" width="220" height="80" rx="8" fill="#f2f3f3" stroke="#545b64" stroke-width="1.4"/>
+<text x="150.0" y="264" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Customer</text>
+<text x="150.0" y="280" font-size="11" text-anchor="middle" fill="#414d5c">calls the BMW Customer Care number</text>
+<text x="150.0" y="294" font-size="11" text-anchor="middle" fill="#414d5c">from any phone</text>
+<rect x="40" y="600" width="220" height="110" rx="8" fill="#f3ecfd" stroke="#7d3fd1" stroke-width="1.4"/>
+<text x="150.0" y="632" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Human specialist</text>
+<text x="150.0" y="648" font-size="11" text-anchor="middle" fill="#414d5c">takes the call in the</text>
+<text x="150.0" y="662" font-size="11" text-anchor="middle" fill="#414d5c">contact-centre workspace, summary</text>
+<text x="150.0" y="676" font-size="11" text-anchor="middle" fill="#414d5c">shown on screen</text>
+<rect x="300" y="232" width="230" height="150" rx="8" fill="#f3ecfd" stroke="#7d3fd1" stroke-width="1.4"/>
+<text x="415.0" y="270" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Amazon Connect</text>
+<text x="415.0" y="286" font-size="11" text-anchor="middle" fill="#414d5c">German +49 number · language menu ·</text>
+<text x="415.0" y="300" font-size="11" text-anchor="middle" fill="#414d5c">flow transfers to the agent over SIP</text>
+<text x="415.0" y="314" font-size="11" text-anchor="middle" fill="#414d5c">with a case id · DE / EN skill</text>
+<text x="415.0" y="328" font-size="11" text-anchor="middle" fill="#414d5c">queues (or BMW&#x27;s existing</text>
+<text x="415.0" y="342" font-size="11" text-anchor="middle" fill="#414d5c">contact-centre platform)</text>
+<rect x="300" y="420" width="230" height="95" rx="8" fill="#fdecea" stroke="#d13212" stroke-width="1.4"/>
+<text x="415.0" y="444" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Session border controller</text>
+<text x="415.0" y="460" font-size="11" text-anchor="middle" fill="#414d5c">BMW DMZ · SIP over TLS + SRTP ·</text>
+<text x="415.0" y="474" font-size="11" text-anchor="middle" fill="#414d5c">accepts only the contact centre&#x27;s</text>
+<text x="415.0" y="488" font-size="11" text-anchor="middle" fill="#414d5c">addresses</text>
+<rect x="300" y="600" width="230" height="90" rx="8" fill="#f3ecfd" stroke="#7d3fd1" stroke-width="1.4"/>
+<text x="415.0" y="629" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Agent console</text>
+<text x="415.0" y="645" font-size="11" text-anchor="middle" fill="#414d5c">live handover queue, opened on the</text>
+<text x="415.0" y="659" font-size="11" text-anchor="middle" fill="#414d5c">BMW intranet</text>
+<rect x="600" y="440" width="200" height="115" rx="8" fill="#fdecea" stroke="#d13212" stroke-width="1.4"/>
+<text x="700.0" y="468" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">SIP media gateway</text>
+<text x="700.0" y="484" font-size="11" text-anchor="middle" fill="#414d5c">answers the SIP call and</text>
+<text x="700.0" y="498" font-size="11" text-anchor="middle" fill="#414d5c">streams its audio to the agent</text>
+<text x="700.0" y="512" font-size="11" text-anchor="middle" fill="#414d5c">(e.g. AudioCodes VoiceAI</text>
+<text x="700.0" y="526" font-size="11" text-anchor="middle" fill="#414d5c">Connect or FreeSWITCH)</text>
+<rect x="600" y="600" width="200" height="80" rx="8" fill="#fdecea" stroke="#d13212" stroke-width="1.4"/>
+<text x="700.0" y="624" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Internal load balancer</text>
+<text x="700.0" y="640" font-size="11" text-anchor="middle" fill="#414d5c">HTTPS, BMW certificate ·</text>
+<text x="700.0" y="654" font-size="11" text-anchor="middle" fill="#414d5c">sign-in through BMW SSO</text>
+<rect x="600" y="720" width="200" height="120" rx="8" fill="#fdf0f7" stroke="#c7166f" stroke-width="1.4"/>
+<text x="700.0" y="750" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Langfuse (self-hosted)</text>
+<text x="700.0" y="766" font-size="11" text-anchor="middle" fill="#414d5c">traces every turn: prompts,</text>
+<text x="700.0" y="780" font-size="11" text-anchor="middle" fill="#414d5c">tool calls, latency, cost ·</text>
+<text x="700.0" y="794" font-size="11" text-anchor="middle" fill="#414d5c">runs in the VPC · demo uses</text>
+<text x="700.0" y="808" font-size="11" text-anchor="middle" fill="#414d5c">LangSmith</text>
+<rect x="840" y="450" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="915.0" y="474" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Phone audio transport</text>
+<text x="915.0" y="490" font-size="11" text-anchor="middle" fill="#414d5c">8 kHz audio in / out ·</text>
+<text x="915.0" y="504" font-size="11" text-anchor="middle" fill="#414d5c">barge-in</text>
+<rect x="1005" y="450" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1080.0" y="474" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Speech to text</text>
+<text x="1080.0" y="490" font-size="11" text-anchor="middle" fill="#414d5c">Transcribe streaming ·</text>
+<text x="1080.0" y="504" font-size="11" text-anchor="middle" fill="#414d5c">VAD · Smart Turn</text>
+<rect x="1170" y="450" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1245.0" y="467" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Escalation guard</text>
+<text x="1245.0" y="483" font-size="11" text-anchor="middle" fill="#414d5c">rules on every turn:</text>
+<text x="1245.0" y="497" font-size="11" text-anchor="middle" fill="#414d5c">safety, legal, refund,</text>
+<text x="1245.0" y="511" font-size="11" text-anchor="middle" fill="#414d5c">human</text>
+<rect x="1335" y="450" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1410.0" y="474" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Agent (LangGraph)</text>
+<text x="1410.0" y="490" font-size="11" text-anchor="middle" fill="#414d5c">LLM ↔ tools loop ·</text>
+<text x="1410.0" y="504" font-size="11" text-anchor="middle" fill="#414d5c">fillers · time-boxed</text>
+<rect x="1500" y="450" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1575.0" y="474" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Text to speech</text>
+<text x="1575.0" y="490" font-size="11" text-anchor="middle" fill="#414d5c">Polly neural voice,</text>
+<text x="1575.0" y="504" font-size="11" text-anchor="middle" fill="#414d5c">German + English</text>
+<rect x="840" y="600" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="915.0" y="624" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">FastAPI</text>
+<text x="915.0" y="640" font-size="11" text-anchor="middle" fill="#414d5c">console API · health</text>
+<text x="915.0" y="654" font-size="11" text-anchor="middle" fill="#414d5c">checks</text>
+<rect x="1005" y="600" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1080.0" y="624" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">PII masking</text>
+<text x="1080.0" y="640" font-size="11" text-anchor="middle" fill="#414d5c">phones, cards, VINs,</text>
+<text x="1080.0" y="654" font-size="11" text-anchor="middle" fill="#414d5c">email in logs</text>
+<rect x="1170" y="600" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1245.0" y="624" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Conversation analyst</text>
+<text x="1245.0" y="640" font-size="11" text-anchor="middle" fill="#414d5c">intent · sentiment ·</text>
+<text x="1245.0" y="654" font-size="11" text-anchor="middle" fill="#414d5c">confidence</text>
+<rect x="1335" y="600" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1410.0" y="624" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Handover builder</text>
+<text x="1410.0" y="640" font-size="11" text-anchor="middle" fill="#414d5c">LLM summary, rules</text>
+<text x="1410.0" y="654" font-size="11" text-anchor="middle" fill="#414d5c">fallback</text>
+<rect x="1500" y="600" width="150" height="80" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1575.0" y="624" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Tools + guardrails</text>
+<text x="1575.0" y="640" font-size="11" text-anchor="middle" fill="#414d5c">identify first · safe</text>
+<text x="1575.0" y="654" font-size="11" text-anchor="middle" fill="#414d5c">actions · no refunds</text>
+<rect x="840" y="740" width="315" height="70" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="997.5" y="759" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Resilience</text>
+<text x="997.5" y="775" font-size="11" text-anchor="middle" fill="#414d5c">health check · 120 s drain · model timeouts · AI</text>
+<text x="997.5" y="789" font-size="11" text-anchor="middle" fill="#414d5c">failure → handover</text>
+<rect x="1170" y="740" width="150" height="70" rx="8" fill="#ffffff" stroke="#e07b00" stroke-width="1.4"/>
+<text x="1245.0" y="759" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Case record</text>
+<text x="1245.0" y="775" font-size="11" text-anchor="middle" fill="#414d5c">customer, actions,</text>
+<text x="1245.0" y="789" font-size="11" text-anchor="middle" fill="#414d5c">promises, triggers</text>
+<rect x="860" y="254" width="300" height="70" rx="8" fill="#eefaf0" stroke="#1d8102" stroke-width="1.4"/>
+<text x="1010.0" y="273" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Amazon Transcribe</text>
+<text x="1010.0" y="289" font-size="11" text-anchor="middle" fill="#414d5c">streaming speech to text, de-DE + en; audio</text>
+<text x="1010.0" y="303" font-size="11" text-anchor="middle" fill="#414d5c">stays in AWS Frankfurt</text>
+<rect x="1340" y="254" width="300" height="70" rx="8" fill="#eefaf0" stroke="#1d8102" stroke-width="1.4"/>
+<text x="1490.0" y="273" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Amazon Polly</text>
+<text x="1490.0" y="289" font-size="11" text-anchor="middle" fill="#414d5c">neural voices, German + English (or a BMW LLM</text>
+<text x="1490.0" y="303" font-size="11" text-anchor="middle" fill="#414d5c">API speech endpoint)</text>
+<rect x="1750" y="232" width="260" height="100" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="259" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">BMW LLM API</text>
+<text x="1880.0" y="275" font-size="11" text-anchor="middle" fill="#414d5c">agent, analyst and handover models ·</text>
+<text x="1880.0" y="289" font-size="11" text-anchor="middle" fill="#414d5c">streaming + tool calling · no data leaves</text>
+<text x="1880.0" y="303" font-size="11" text-anchor="middle" fill="#414d5c">BMW</text>
+<rect x="1750" y="380" width="260" height="58" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="400" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">BMW API gateway</text>
+<text x="1880.0" y="416" font-size="11" text-anchor="middle" fill="#414d5c">OAuth scopes per tool · quotas · audit</text>
+<rect x="1750" y="448" width="260" height="46" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="476" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">CRM / identity</text>
+<rect x="1750" y="502" width="260" height="46" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="530" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Orders &amp; delivery</text>
+<rect x="1750" y="556" width="260" height="46" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="584" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">ConnectedDrive / My BMW status</text>
+<rect x="1750" y="610" width="260" height="46" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="638" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Warranty &amp; service (dealer DMS)</text>
+<rect x="1750" y="664" width="260" height="46" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="692" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Wallbox telemetry</text>
+<rect x="1750" y="900" width="260" height="92" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="930" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">BMW CI/CD pipeline</text>
+<text x="1880.0" y="946" font-size="11" text-anchor="middle" fill="#414d5c">tests · image scan · Terraform plan /</text>
+<text x="1880.0" y="960" font-size="11" text-anchor="middle" fill="#414d5c">apply: dev → int → prod</text>
+<rect x="1750" y="1040" width="260" height="72" rx="8" fill="#eaf2fc" stroke="#1c69d4" stroke-width="1.4"/>
+<text x="1880.0" y="1067" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">On-call / IT service management</text>
+<text x="1880.0" y="1083" font-size="11" text-anchor="middle" fill="#414d5c">receives the alarms</text>
+<rect x="840" y="910" width="150" height="72" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="915.0" y="923" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Secrets Manager</text>
+<text x="915.0" y="939" font-size="11" text-anchor="middle" fill="#414d5c">KMS-encrypted · LLM API</text>
+<text x="915.0" y="953" font-size="11" text-anchor="middle" fill="#414d5c">credential, console</text>
+<text x="915.0" y="967" font-size="11" text-anchor="middle" fill="#414d5c">secret</text>
+<rect x="1005" y="910" width="150" height="72" rx="8" fill="#fdf0f7" stroke="#c7166f" stroke-width="1.4"/>
+<text x="1080.0" y="930" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">CloudWatch</text>
+<text x="1080.0" y="946" font-size="11" text-anchor="middle" fill="#414d5c">logs, latency metric,</text>
+<text x="1080.0" y="960" font-size="11" text-anchor="middle" fill="#414d5c">dashboard</text>
+<rect x="1170" y="910" width="150" height="72" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="1245.0" y="930" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">DynamoDB</text>
+<text x="1245.0" y="946" font-size="11" text-anchor="middle" fill="#414d5c">cases + handovers ·</text>
+<text x="1245.0" y="960" font-size="11" text-anchor="middle" fill="#414d5c">PITR · KMS · TTL</text>
+<rect x="1335" y="910" width="150" height="72" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="1410.0" y="930" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">SQS</text>
+<text x="1410.0" y="946" font-size="11" text-anchor="middle" fill="#414d5c">handovers for the CRM +</text>
+<text x="1410.0" y="960" font-size="11" text-anchor="middle" fill="#414d5c">dead-letter queue</text>
+<rect x="1500" y="910" width="150" height="72" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="1575.0" y="930" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">ECR</text>
+<text x="1575.0" y="946" font-size="11" text-anchor="middle" fill="#414d5c">immutable, scanned</text>
+<text x="1575.0" y="960" font-size="11" text-anchor="middle" fill="#414d5c">images</text>
+<rect x="1005" y="1040" width="150" height="72" rx="8" fill="#fdf0f7" stroke="#c7166f" stroke-width="1.4"/>
+<text x="1080.0" y="1060" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Alarms → SNS</text>
+<text x="1080.0" y="1076" font-size="11" text-anchor="middle" fill="#414d5c">latency p90, errors,</text>
+<text x="1080.0" y="1090" font-size="11" text-anchor="middle" fill="#414d5c">queue age</text>
+<rect x="1170" y="1040" width="150" height="72" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="1245.0" y="1053" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">Handover lookup</text>
+<text x="1245.0" y="1069" font-size="11" text-anchor="middle" fill="#414d5c">Lambda: contact flow</text>
+<text x="1245.0" y="1083" font-size="11" text-anchor="middle" fill="#414d5c">reads the summary by</text>
+<text x="1245.0" y="1097" font-size="11" text-anchor="middle" fill="#414d5c">case id</text>
+<rect x="1335" y="1040" width="150" height="72" rx="8" fill="#e8f1fd" stroke="#3b48cc" stroke-width="1.4"/>
+<text x="1410.0" y="1067" font-size="13.5" font-weight="700" text-anchor="middle" fill="#16191f">CRM case writer</text>
+<text x="1410.0" y="1083" font-size="11" text-anchor="middle" fill="#414d5c">Lambda · retries · DLQ</text>
+</svg>
